@@ -5,5 +5,4 @@ This wiki contains detailed documentation for **ActiveJob::Web**, including setu
 ## Quick Links
 - [Getting Started](Getting-Started)
 - [Contributing Guidelines](Contributing-Guidelines)
-- [Job Configuration](Job-Configuration)
 
